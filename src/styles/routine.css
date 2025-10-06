@@ -1,11 +1,11 @@
 :root {
-  --bg-color: #fff9e6;        
-  --slot-color: #fff3cc;      
-  --task-color: #ffe0a3;      
-  --text-color: #4d3b00;      
-  --heading-color: #7a5c00;   
-  --coins-bg: #fff2b8;        
-  --coins-text: #d78f00;      
+  --bg-color: #f0f8ff;        
+  --slot-color: #d0e7ff;      
+  --task-color: #a0d2ff;    
+  --text-color: #1a1a2e;      
+  --heading-color: #0f3460;   
+  --coins-bg: #e0f7ff;        
+  --coins-text: #0077b6;      
 }
 
 body {
